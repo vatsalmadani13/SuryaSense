@@ -1,0 +1,26 @@
+# Installed packages and build output
+node_modules/
+dist/
+.venv/
+__pycache__/
+
+# Private settings, for example API keys
+.env
+.env.*
+
+# Company and government PDFs. Links to them are in the CSV files and README
+*.pdf
+
+# Unpacked copies of files that are already here as .csv.gz
+data_first/02_weather/*.csv/
+data_first/03_dust/*.csv/
+
+# Cannot be shared again: Kaggle data, and text taken from the PDFs
+data_first/06_solar_output/kaggle*
+data_first/11_rag/chunks.jsonl
+
+# Personal work: old designs, plans and notes
+/data/
+/design_options/
+/plan/
+*Notes (Hinglish).md
