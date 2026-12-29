@@ -1,0 +1,30 @@
+.footer {
+  padding: 26px 0 84px; /* space for the chat button */
+  border-top: 3px solid var(--orange);
+  background: var(--beige);
+  font-size: 14px;
+}
+.footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 32px;
+}
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+.footer p {
+  flex-basis: 100%;
+  color: var(--soft);
+}

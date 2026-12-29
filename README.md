@@ -2,12 +2,11 @@
 
 A solar advisor for homes, businesses and land in India. It covers Gujarat, Maharashtra, Rajasthan, Uttar Pradesh and Delhi.
 
-> Work in progress. The code is being added in parts.
-
 ## What it does
 - Suggests a solar size from the electricity bill, the appliances or a budget
 - Estimates the price, subsidy, savings and payback time
 - Compares panel companies, and prints a one-page estimate
+- Predicts the solar units of the next seven days with a trained model
 - Explains the subsidy in each of the five states
 
 ## Built with
@@ -15,12 +14,13 @@ A solar advisor for homes, businesses and land in India. It covers Gujarat, Maha
 |---|---|
 | Website | React, Vite, plain CSS |
 | Model | Python, scikit-learn (random forest) |
-| Next | FastAPI, to connect the model to the website |
+| Backend | FastAPI, runs the model for the website |
 
 ## Folders
 | Folder | What is inside |
 |---|---|
 | `frontend` | The website |
+| `backend` | FastAPI app that answers with the model's predictions |
 | `ml` | Trains and tests the model that predicts solar output |
 | `data_first` | Data, sources and the scripts that collected it |
 
@@ -32,8 +32,23 @@ npm run dev
 ```
 Then open http://localhost:3050.
 
+## Run the model
+Needs Python 3.13. The first time, from the main folder:
+```
+python -m venv ml/.venv
+ml\.venv\Scripts\python -m pip install -r backend/requirements.txt
+```
+Then, in a second terminal:
+```
+cd backend
+..\ml\.venv\Scripts\python -m uvicorn main:app --port 8050
+```
+On Windows, `Start SuryaSense.bat` starts both. Without the model, the website uses a simple formula for the seven-day forecast and says so.
+
+To test the backend, run `..\ml\.venv\Scripts\python -m pytest` in the `backend` folder.
+
 ## Good to know
-- The website does not use the model yet.
+- The calculator uses monthly figures that the model worked out in advance for 173 districts. The seven-day forecast asks the model live.
 - The model learned from six rooftops in the USA, because no long public record from an Indian home was found. Its results and limits are in `ml/README.md`.
 - Prices are estimates from public price lists, not quotes.
 

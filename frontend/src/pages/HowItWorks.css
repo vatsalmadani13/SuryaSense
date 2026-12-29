@@ -1,0 +1,16 @@
+.wide-photo {
+  height: 346px;
+  object-fit: cover;
+  object-position: 50% 74%;
+}
+.text p {
+  margin-bottom: 10px;
+}
+.text .button {
+  margin-top: 9px;
+}
+@media (max-width: 600px) {
+  .wide-photo {
+    height: 202px;
+  }
+}

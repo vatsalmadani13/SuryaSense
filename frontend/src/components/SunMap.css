@@ -1,0 +1,105 @@
+.sunmap {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 46px;
+  align-items: center;
+}
+.sunmap svg {
+  display: block;
+  width: 100%;
+  max-height: 461px;
+}
+.sunmap .area {
+  stroke: #fff;
+  stroke-width: 1.2;
+  cursor: pointer;
+  transition: fill 0.5s;
+}
+.sunmap .area:hover {
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.sunmap .border {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 6;
+  pointer-events: none;
+}
+.sunmap .mine {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 7;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.sunmap-read {
+  margin-top: 33px;
+  min-height: 170px;
+}
+.sunmap-read b {
+  font-size: 17px;
+}
+.sunmap-number {
+  color: var(--orange-dark);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+.sunmap-months {
+  display: flex;
+  margin-top: 19px;
+  border-radius: 9px;
+  background: var(--beige);
+  padding: 5px;
+}
+.sunmap-months button {
+  flex: 1;
+  min-height: 30px;
+  padding: 0 2px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.sunmap-months button:hover {
+  background: #fff;
+}
+.sunmap-months button[aria-pressed='true'] {
+  background: var(--orange);
+  color: var(--ink);
+  font-weight: 600;
+}
+.sunmap-scale {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+}
+.sunmap-scale i {
+  width: 86px;
+  height: 9px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #fbead6, #f6b57c 40%, #e87722 72%, #a8480a);
+}
+
+@media (max-width: 900px) {
+  .sunmap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .sunmap-read {
+    margin-top: 20px;
+    min-height: 144px;
+  }
+  .sunmap-months {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .sunmap-months button:first-child {
+    grid-column: 1 / -1;
+  }
+}

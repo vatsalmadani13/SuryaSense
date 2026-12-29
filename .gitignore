@@ -3,6 +3,7 @@ node_modules/
 dist/
 .venv/
 __pycache__/
+.pytest_cache/
 
 # Private settings, for example API keys
 .env

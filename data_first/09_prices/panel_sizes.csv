@@ -1,0 +1,18 @@
+﻿brand,type,from_watt,to_watt,source
+adani,Mono PERC,540,555,05_datasheets/adani/shine-perc-g2g-gen-ii.pdf
+adani,TOPCon,550,580,05_datasheets/adani/shine-topcon-g2g-gen-ii.pdf
+adani,TOPCon,610,640,https://www.adanisolar.com/product-topcon-shine-series
+rayzon,Mono PERC,540,555,05_datasheets/rayzon/bifacial-g2g.pdf
+rayzon,TOPCon,580,600,05_datasheets/rayzon/topcon-domestic.pdf
+rayzon,TOPCon,610,630,05_datasheets/rayzon/topcon-210r.pdf
+goldi,TOPCon,565,595,05_datasheets/goldi/module-catalogue.pdf
+goldi,TOPCon,600,620,05_datasheets/goldi/module-catalogue.pdf
+waaree,Mono PERC,540,540,https://shop.waaree.com/waaree-540wp-144cells-24-volts-framed-dual-glass-mono-perc-bifacial-dcr-solar-modules/
+waaree,Small TOPCon,435,460,05_datasheets/waaree/topcon-435-460.pdf
+waaree,TOPCon,560,600,05_datasheets/waaree/topcon-560-600.pdf
+waaree,TOPCon,605,635,05_datasheets/waaree/topcon-600-635.pdf
+tata,Mono PERC,540,550,https://solarbasti.in/tata-solar-panel-price-list-2026-rates-subsidy/
+tata,Mono PERC,570,600,05_datasheets/tata/tp600-glass-glass.pdf
+premier,Mono PERC,530,560,05_datasheets/premier/pe-144-perc-530-560.pdf
+premier,TOPCon,560,590,05_datasheets/premier/pe-144-topcon-560-590.pdf
+premier,TOPCon,595,640,05_datasheets/premier/pe-132-topcon-580-640.pdf

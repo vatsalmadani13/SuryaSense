@@ -1,0 +1,347 @@
+.calculator {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+  gap: 58px;
+  align-items: start;
+  padding: 40px 0 75px;
+}
+.size-choice {
+  margin-top: 26px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.popup {
+  position: relative;
+  margin: 14px 0 18px;
+  padding: 16px 48px 16px 18px;
+  border: 1px solid #f3b683;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(58 46 38 / 0.16);
+  animation: pop 0.25s ease-out;
+}
+.popup p {
+  margin: 4px 0 12px;
+  font-size: 15px;
+}
+.popup-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.popup-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .popup {
+    animation: none;
+  }
+}
+.compare-sizes {
+  margin-top: 8px;
+}
+.compare-sizes thead b {
+  display: block;
+  font-size: 17px;
+  color: var(--ink);
+}
+.field-first {
+  margin-top: 18px;
+}
+.bill {
+  position: sticky;
+  top: 80px;
+}
+.bill-roof {
+  margin-bottom: 10px;
+  padding: 16px 17px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--beige);
+}
+/* One small drawing for each solar panel */
+.roof-panels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 14px;
+}
+.roof-panels i {
+  width: 30px;
+  height: 48px;
+  border: 2px solid #dfe5ea;
+  border-radius: 3px;
+  background:
+    repeating-linear-gradient(#8fa3ba 0 1px, transparent 1px 11px),
+    repeating-linear-gradient(90deg, #8fa3ba 0 1px, #23395b 1px 9px);
+}
+.bill-roof b {
+  display: block;
+  font-size: 31px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.bill dl {
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 10px 17px;
+}
+.bill dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+}
+.bill dd {
+  margin: 0;
+  font-weight: 600;
+}
+.bill .total {
+  margin: 8px -12px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--orange);
+  color: var(--ink);
+  align-items: center;
+  font-weight: 600;
+}
+.bill .total dd {
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+}
+.bill .small {
+  margin-top: 9px;
+}
+.print {
+  margin-top: 10px;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.appliances {
+  margin-bottom: 10px;
+}
+.appliances li {
+  display: grid;
+  grid-template-columns: 1fr auto 100px;
+  gap: 12px;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+.appliances label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.appliances input {
+  height: 33px;
+  padding: 0 8px;
+}
+.appliances-total {
+  margin-bottom: 19px;
+}
+.ac-sizes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+}
+.ac-sizes li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 8px 7px 12px;
+  border: 1.5px solid #cdbfae;
+  border-radius: 9px;
+  background: #fff;
+}
+.ac-sizes small {
+  display: block;
+  font-size: 13px;
+  color: var(--soft);
+}
+.stepper {
+  display: flex;
+  align-items: center;
+}
+.stepper b {
+  width: 27px;
+  text-align: center;
+}
+.stepper button {
+  width: 33px;
+  height: 33px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--beige);
+  color: inherit;
+  font: inherit;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+}
+.stepper button:hover {
+  background: var(--orange);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 14px;
+  margin: 29px 0 19px;
+}
+.options article {
+  padding: 24px;
+  border-radius: 14px;
+  background: var(--beige);
+}
+.options .best {
+  background: var(--peach);
+}
+.options-price {
+  margin: 6px 0 14px;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.options li {
+  padding: 10px 0;
+  border-top: 1px solid rgb(58 46 38 / 0.2);
+}
+.options ul {
+  margin-bottom: 10px;
+}
+
+.quote-help {
+  margin-bottom: 19px;
+}
+
+.print-top {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .calculator {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 29px;
+    padding: 26px 0 49px;
+  }
+  .bill {
+    position: static;
+  }
+  .options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .options article {
+    padding: 19px;
+  }
+}
+@media (max-width: 480px) {
+  .ac-sizes {
+    grid-template-columns: 1fr;
+  }
+  .appliances li {
+    grid-template-columns: 1fr auto;
+    gap: 6px 9px;
+  }
+  .appliances label {
+    grid-column: 2;
+    width: 94px;
+  }
+}
+@media print {
+  body {
+    background: #fff;
+  }
+  .bill .small {
+    grid-column: 1 / -1;
+    max-width: none;
+    margin: 4px 0 0;
+  }
+  .bill-roof {
+    padding: 12px 14px;
+  }
+  .roof-panels {
+    gap: 3px;
+    margin-top: 8px;
+  }
+  .roof-panels i {
+    width: 16px;
+    height: 27px;
+  }
+  .bill dl {
+    padding: 6px 17px;
+    font-size: 14px;
+  }
+  .bill dl div {
+    padding: 1px 0;
+  }
+  .bill .total {
+    margin: 4px -12px;
+  }
+  .print-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    margin-bottom: 14px;
+  }
+  .print-top b {
+    font-size: 21px;
+  }
+  .calculator-tabs,
+  .header,
+  .footer,
+  .section:not(.brand-sizes),
+  .page-title,
+  .calculator form,
+  .print {
+    display: none !important;
+  }
+  .calculator {
+    display: block;
+    width: 100%;
+    padding: 0;
+  }
+  .bill {
+    position: static;
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 4px 12px;
+    align-items: start;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
+/* A price range is longer than one price, so it is smaller. */
+.bill .total .range {
+  font-size: 19px;
+  white-space: nowrap;
+}

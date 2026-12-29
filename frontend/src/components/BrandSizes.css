@@ -1,0 +1,79 @@
+.brand-sizes table {
+  margin: 18px 0 12px;
+}
+.brand-sizes tbody th {
+  min-width: 146px;
+}
+.brand-sizes select {
+  display: block;
+  width: 138px;
+  height: 36px;
+  margin-top: 5px;
+  padding-left: 9px;
+  font-size: 14px;
+  font-weight: 400;
+}
+.brand-sizes small,
+.brand-sizes .print-type {
+  display: none;
+}
+.brand-sizes .small + .small {
+  margin-top: 6px;
+}
+
+@media screen and (max-width: 760px) {
+  .brand-sizes .wide {
+    display: none;
+  }
+  .brand-sizes tbody th {
+    min-width: 0;
+  }
+  .brand-sizes :is(td, th) {
+    padding-right: 6px;
+  }
+  .brand-sizes :is(td, th):last-child {
+    padding-right: 0;
+  }
+  .brand-sizes small {
+    display: block;
+    margin-top: 5px;
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--soft);
+  }
+}
+
+@media print {
+  .brand-sizes .lead {
+    display: none;
+  }
+  .brand-sizes select {
+    display: none;
+  }
+  .brand-sizes .print-type {
+    display: inline;
+    margin-left: 6px;
+    font-weight: 400;
+  }
+  .brand-sizes .small {
+    max-width: none;
+    font-size: 12px;
+  }
+  .brand-sizes {
+    padding: 10px 0 0;
+  }
+  .brand-sizes .wrap {
+    width: 100%;
+  }
+  .brand-sizes h2 {
+    font-size: 17px;
+  }
+  .brand-sizes table {
+    margin: 4px 0;
+    font-size: 12.5px;
+  }
+  .brand-sizes :is(td, th) {
+    padding: 3px 8px 3px 0;
+  }
+}

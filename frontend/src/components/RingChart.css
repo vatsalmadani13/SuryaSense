@@ -1,0 +1,72 @@
+.ring {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 460px);
+  gap: 64px;
+  align-items: center;
+  margin-top: 26px;
+}
+.ring-picture {
+  position: relative;
+}
+.ring-picture svg {
+  display: block;
+  width: 100%;
+  transform: rotate(-90deg); /* start at the top */
+}
+.ring-picture circle {
+  fill: none;
+  stroke-width: 28;
+  pointer-events: stroke;
+  transition: opacity 0.2s;
+}
+.ring-picture .faded {
+  opacity: 0.3;
+}
+.ring-picture p {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+.ring-picture b {
+  font-size: 25px;
+  line-height: 1.2;
+}
+.ring-picture span {
+  max-width: 130px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--soft);
+}
+.ring li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+}
+.ring li.active {
+  background: var(--beige);
+}
+.ring li i {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+.ring li b {
+  margin-left: auto;
+  font-weight: 600;
+}
+@media (max-width: 800px) {
+  .ring {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .ring-picture {
+    width: 230px;
+    margin: 0 auto;
+  }
+}

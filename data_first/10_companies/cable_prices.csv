@@ -1,0 +1,9 @@
+company,size_sq_mm,price_rs_per_metre,price_type,source,checked,note
+Havells,4,108.81-115.51,list price before discount,https://cablepriceindia.com/category/solar-dc-cable-prices,2026-12-28,Dealers usually give 25-55% off
+Polycab,4,143.35-148.50,list price before discount,https://cablepriceindia.com/category/solar-dc-cable-prices,2026-12-28,Column read from page text
+Havells,6,159-168,list price before discount,https://cablepriceindia.com/category/solar-dc-cable-prices,2026-12-28,
+Polycab,6,212-218,list price before discount,https://cablepriceindia.com/category/solar-dc-cable-prices,2026-12-28,Column read from page text
+RR Kabel,6,201.42,list price before discount,https://cablepriceindia.com/category/solar-dc-cable-prices,2026-12-28,Column read from page text
+Finolex,4,62.43,one dealer before tax,https://mountcable.com,2026-12-28,Dealer price dated 4 Sep 2026
+Finolex,6,91.06,one dealer before tax,https://mountcable.com,2026-12-28,Dealer price dated 4 Sep 2026
+KEI,4,52,one IndiaMART listing,https://www.indiamart.com,2026-12-28,Weak source: not shown on the site

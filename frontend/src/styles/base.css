@@ -1,0 +1,236 @@
+/* Light theme: off-white, beige and orange. Change the colours here. */
+:root {
+  --cream: #fbf7f0; /* page background */
+  --beige: #f1e8da;
+  --peach: #fce6d2; /* light orange */
+  --orange: #f08030;
+  --orange-dark: #a54606; /* for orange text */
+  --ink: #3a2e26;
+  --soft: #6f6055; /* quieter text */
+  --line: #e8decf;
+  --chart-orange: #e06a14; /* units made */
+  --chart-blue: #1f6f9f; /* units used */
+  --good: #2f6b3c;
+  --bad: #b0321c;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scroll-padding-top: 80px;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font:
+    400 16px/1.55 'Figtree Variable',
+    sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  font-variant-numeric: tabular-nums;
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 17px;
+  letter-spacing: 0;
+}
+p {
+  max-width: 62ch;
+  text-wrap: pretty;
+}
+a {
+  color: inherit;
+  text-decoration-color: var(--orange);
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: var(--orange-dark);
+}
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+img {
+  display: block;
+  width: 100%;
+}
+:focus-visible {
+  outline: 2px solid var(--orange-dark);
+  outline-offset: 2px;
+}
+
+.wrap {
+  width: min(1040px, 100% - 40px);
+  margin: 0 auto;
+}
+.section {
+  padding: 48px 0;
+  background: #fff;
+}
+.section.cream {
+  background: var(--cream);
+}
+.lead {
+  margin-top: 8px;
+}
+.small {
+  font-size: 14px;
+  color: var(--soft);
+}
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.two.middle {
+  align-items: center;
+}
+.photo {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 20px;
+  border: 1px solid var(--orange);
+  border-radius: 9px;
+  background: var(--orange);
+  color: #2b1a0e;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  background: #f69550;
+  color: #2b1a0e;
+}
+.button.plain {
+  background: none;
+}
+.button.plain:hover {
+  background: var(--peach);
+}
+
+.page-title {
+  padding: 36px 0 28px;
+}
+.page-title p {
+  margin-top: 6px;
+  color: var(--soft);
+}
+
+/* Numbered steps */
+.steps {
+  counter-reset: step;
+}
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 0 0 18px 42px;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: -2px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--peach);
+  color: var(--orange-dark);
+  font-weight: 600;
+  font-size: 15px;
+  display: grid;
+  place-items: center;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+th,
+td {
+  padding: 10px 14px 10px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th:last-child,
+td:last-child {
+  padding-right: 0;
+}
+thead th {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--soft);
+}
+tbody th {
+  font-weight: 600;
+}
+.right {
+  text-align: right;
+}
+
+/* A coloured message, such as "Clean them this week" */
+.message {
+  border-radius: 12px;
+  padding: 18px 20px;
+  background: var(--beige);
+}
+.message h3 {
+  font-size: 20px;
+}
+.message p {
+  margin-top: 4px;
+}
+.message.good {
+  background: #e3efdf;
+}
+.message.good h3 {
+  color: var(--good);
+}
+.message.warn {
+  background: var(--peach);
+}
+.message.bad {
+  background: #f9dcd3;
+}
+.message.bad h3 {
+  color: var(--bad);
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 36px 0;
+  }
+  .two {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

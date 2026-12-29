@@ -1,0 +1,24 @@
+﻿brand,type,watts,low_per_watt,high_per_watt,gst,used,note,source_link,with_gst,checked_on
+adani,Mono PERC,540-560,21.85,23.0,excluded,yes,maker's own site,https://www.adanisolar.com/Product-MonoPERC-Shine,23.55,2026-12-29
+adani,TOPCon,610-640,24.1,25.3,excluded,yes,maker's own site,https://www.adanisolar.com/product-topcon-shine-series,25.94,2026-12-29
+rayzon,Mono PERC,550,23.3,23.3,not stated,yes,dealer listing,https://dir.indiamart.com/impcat/rayzon-solar-panel.html,24.47,2026-12-29
+rayzon,Mono PERC,540-555,22.99,22.99,not stated,yes,dealer listing,https://dir.indiamart.com/impcat/rayzon-solar-panel.html,24.14,2026-12-29
+rayzon,TOPCon,600,24,24,not stated,yes,dealer listing,https://dir.indiamart.com/impcat/rayzon-solar-panel.html,25.2,2026-12-29
+rayzon,TOPCon,580-600,22.99,22.99,not stated,yes,dealer listing,https://dir.indiamart.com/impcat/rayzon-solar-panel.html,24.14,2026-12-29
+rayzon,TOPCon,610,25,25,not stated,yes,dealer listing,https://dir.indiamart.com/impcat/rayzon-solar-panel.html,26.25,2026-12-29
+rayzon,TOPCon,600,28.17,28.17,not stated,yes,"dealer listing, Rs 16,900 per panel",https://dir.indiamart.com/impcat/rayzon-solar-panel.html,29.58,2026-12-29
+goldi,TOPCon,590,26.5,26.5,not stated,yes,"dealer, Chhatrapati Sambhajinagar",https://www.indiamart.com/proddetail/goldi-solar-panel-dcr-2854915404773.html,27.83,2026-12-29
+goldi,TOPCon,575,22.5,22.5,not stated,yes,"dealer, Faridabad",https://www.indiamart.com/proddetail/goldy-solar-dcr-topcon-2859231980473.html,23.62,2026-12-29
+goldi,TOPCon,600,24.75,24.75,not stated,no,not used: DCR not stated,https://www.indiamart.com/proddetail/600-wp-goldi-heloc-plus-solar-panel-2859093488012.html,25.99,2026-12-29
+waaree,Mono PERC,540,26.85,26.85,included,yes,"maker's own shop, Rs 14,499 per panel",https://shop.waaree.com/waaree-540wp-144cells-24-volts-framed-dual-glass-mono-perc-bifacial-dcr-solar-modules/,26.85,2026-12-29
+waaree,TOPCon,585,29.06,29.06,included,yes,"maker's own shop, Rs 16,999 per panel",https://shop.waaree.com/waaree-585wp-144cells-24-volts-n-type-framed-dual-glass-bifacial-dcr-solar-module-vz55/,29.06,2026-12-29
+waaree,TOPCon,not stated,23.5,23.5,not stated,yes,"dealer, Surat",https://www.indiamart.com/proddetail/waaree-dcr-topcon-modules-2855383062033.html,24.68,2026-12-29
+waaree,TOPCon,560-580,26.5,26.5,not stated,yes,"dealer, Khamgaon",https://www.indiamart.com/proddetail/waaree-560-wp-bifacial-topcon-dcr-2857226906333.html,27.83,2026-12-29
+tata,Mono PERC,500-550,27,33,excluded,yes,private guide,https://solarbasti.in/tata-solar-panel-price-list-2026-rates-subsidy/,31.5,2026-12-29
+tata,Mono PERC,540,28,28,not stated,yes,"dealer, Surat",https://www.indiamart.com/proddetail/540w-tata-solar-panel-2859099459812.html,29.4,2026-12-29
+tata,Mono PERC,540,27,27,not stated,yes,"dealer, Siliguri",https://www.indiamart.com/proddetail/tata-power-540wp-dcr-solar-panel-2855624443788.html,28.35,2026-12-29
+premier,Mono PERC,540-550,24.5,24.5,not stated,yes,"dealer, New Delhi",https://www.indiamart.com/proddetail/premier-540-550w-dcr-solar-module-2857346297755.html,25.73,2026-12-29
+premier,Mono PERC,540,29.4,29.4,included,yes,"dealer, Lucknow, Rs 15,876 per panel; equals Rs 28 x 540 + 5%, so tax looks included",https://www.indiamart.com/proddetail/540wp-dcr-premier-energies-mono-perc-solar-panel-2857752822573.html,29.4,2026-12-29
+premier,Mono PERC,540,28.7,28.7,not stated,yes,"dealer, Guwahati, Rs 15,500 per panel",https://www.indiamart.com/proddetail/premier-energies-540w-dcr-mono-perc-bifacial-module-2855720478048.html,30.14,2026-12-29
+premier,TOPCon,590-620,24.5,24.5,not stated,yes,"dealer, Kanpur",https://www.indiamart.com/proddetail/premier-energies-topcon-bifacial-solar-panel-590w-620w-dcr-2859768425555.html,25.73,2026-12-29
+premier,TOPCon,560-590,25.2,25.2,not stated,yes,"dealer, Bengaluru",https://www.indiamart.com/proddetail/dcr-premier-energies-560-590w-144-cells-topcon-bifacial-solar-panel-2859331350755.html,26.46,2026-12-29

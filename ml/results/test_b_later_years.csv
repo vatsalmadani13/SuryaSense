@@ -1,0 +1,6 @@
+model,day error,day error %,month error %,total error %,R2
+Website today (sunlight x 0.78),0.614,14.911,13.233,7.977,0.46
+Same performance every day,0.341,8.295,5.259,3.365,0.804
+Linear (Ridge),0.346,8.503,5.927,4.155,0.778
+Random forest,0.319,7.911,5.26,3.85,0.788
+LightGBM,0.322,7.97,5.262,3.857,0.781

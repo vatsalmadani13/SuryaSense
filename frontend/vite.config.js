@@ -3,5 +3,10 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  server: { port: 3050, strictPort: true },
+  server: {
+    port: 3050,
+    strictPort: true,
+    // Calls that start with /api go to the FastAPI backend
+    proxy: { '/api': 'http://127.0.0.1:8050' },
+  },
 });

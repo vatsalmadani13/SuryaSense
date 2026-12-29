@@ -1,0 +1,152 @@
+.prices-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 52px;
+  align-items: end;
+  margin-bottom: 14px;
+}
+.prices-top .field {
+  margin-bottom: 6px;
+}
+.prices li {
+  display: grid;
+  grid-template-columns: 120px 1fr 120px;
+  gap: 24px;
+  align-items: center;
+}
+.prices-name {
+  font-weight: 600;
+}
+.prices-pay {
+  text-align: right;
+  line-height: 1.3;
+}
+.prices-pay b,
+.prices-pay span {
+  display: block;
+}
+.prices-pay b {
+  font-size: 18px;
+}
+.prices-pay span {
+  font-size: 13px;
+  color: var(--soft);
+}
+.prices-line {
+  position: relative;
+  height: 62px;
+}
+.prices-line > * {
+  position: absolute;
+  transition:
+    left 0.4s,
+    width 0.4s;
+}
+/* Thin lines of the scale */
+.prices-line u {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--line);
+}
+/* Subsidy, between the two dots */
+.prices-line i {
+  top: 28px;
+  height: 6px;
+}
+.prices .centre {
+  --colour: #f3b683;
+}
+.prices .state {
+  --colour: var(--chart-blue);
+}
+.prices-line i,
+.prices-key .centre::before,
+.prices-key .state::before {
+  background: var(--colour);
+}
+.prices-line em {
+  top: 23px;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+}
+.prices-line em,
+.prices-key .pay::before,
+.prices-key .full::before {
+  border: 3px solid var(--chart-orange);
+  border-radius: 50%;
+  background: var(--chart-orange);
+}
+.prices-line .full,
+.prices-key .full::before {
+  border-color: var(--ink);
+  background: #fff;
+}
+.prices .prices-scale .prices-line {
+  grid-column: 2;
+  height: 26px;
+}
+.prices-scale span {
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 13px;
+  color: var(--soft);
+}
+.prices-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin-bottom: 10px;
+}
+.prices-key span::before {
+  content: '';
+  box-sizing: border-box;
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 8px;
+  vertical-align: -2px;
+}
+.prices-key .centre::before,
+.prices-key .state::before {
+  width: 20px;
+  height: 6px;
+  vertical-align: 3px;
+}
+
+@media (max-width: 900px) {
+  .prices-top {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 19px;
+  }
+}
+@media (max-width: 600px) {
+  .prices li {
+    grid-template-columns: 1fr auto;
+    gap: 0 12px;
+    padding: 0 14px 4px;
+  }
+  .prices-line {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    height: 40px;
+  }
+  .prices .prices-scale .prices-line {
+    grid-column: 1 / -1;
+  }
+  .prices-scale span:nth-child(even) {
+    display: none;
+  }
+  .prices-line i {
+    top: 17px;
+  }
+  .prices-line em {
+    top: 12px;
+  }
+  .prices-pay {
+    display: flex;
+    gap: 6px;
+    align-items: baseline;
+  }
+}

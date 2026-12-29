@@ -1,0 +1,84 @@
+.brands {
+  margin: 10px 0 22px;
+}
+.brands li {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.brands-name h3 {
+  font-size: 22px;
+}
+.brands dl {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.1fr 1.1fr;
+  gap: 8px;
+}
+.brands dl div {
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+.brands .sorted {
+  background: var(--peach);
+}
+.brands .sorted .small {
+  color: inherit;
+}
+.brands dt {
+  font-size: 14px;
+  color: var(--soft);
+}
+.brands .sorted dt {
+  color: inherit;
+}
+.brands dd {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.brands dd.small {
+  font-size: 14px;
+  font-weight: 400;
+}
+table .right {
+  white-space: nowrap;
+}
+.companies {
+  margin: 16px 0 14px;
+  overflow-x: auto;
+}
+.companies table {
+  min-width: 760px;
+}
+.companies th,
+.companies td {
+  padding-right: 26px;
+}
+.companies + .small {
+  margin-bottom: 8px;
+}
+.cable-note {
+  margin-top: 10px;
+}
+.inverter-text {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+  .brands li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 17px 0;
+  }
+  .brands dl {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brands dl div {
+    padding: 10px 9px;
+  }
+}

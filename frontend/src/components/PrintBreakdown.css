@@ -1,0 +1,24 @@
+.print-breakdown {
+  display: none;
+}
+
+@media print {
+  .print-breakdown {
+    display: block;
+    width: 100%;
+    padding-top: 10px;
+  }
+  .print-breakdown h2 {
+    font-size: 17px;
+  }
+  .print-breakdown table {
+    margin: 6px 0;
+    font-size: 12.5px;
+  }
+  .print-breakdown :is(td, th) {
+    padding: 3px 8px 3px 0;
+  }
+  .print-breakdown .small {
+    max-width: none;
+  }
+}

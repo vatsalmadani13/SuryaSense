@@ -1,0 +1,174 @@
+state,district,latitude,longitude,pincodes
+Delhi,Central Delhi,28.6431,77.2197,13
+Delhi,East Delhi,28.6266,77.298,11
+Delhi,New Delhi,28.6109,77.214,7
+Delhi,North Delhi,28.6921,77.2115,6
+Delhi,North East Delhi,28.7077,77.274,4
+Delhi,North West Delhi,28.7441,77.1027,18
+Delhi,South Delhi,28.5189,77.2294,16
+Delhi,South West Delhi,28.5724,77.0274,29
+Delhi,West Delhi,28.6553,77.0657,16
+Gujarat,Ahmedabad,22.7611,72.2477,80
+Gujarat,Amreli,21.4216,71.2534,34
+Gujarat,Anand,22.4572,72.7924,60
+Gujarat,Banaskantha,24.1951,72.0332,28
+Gujarat,Bharuch,21.7793,72.9224,49
+Gujarat,Bhavnagar,21.5717,71.9007,43
+Gujarat,Dahod,23.0014,73.9842,16
+Gujarat,Gandhi Nagar,23.2529,72.6986,40
+Gujarat,Jamnagar,22.3145,70.2038,51
+Gujarat,Junagadh,21.3729,70.4136,54
+Gujarat,Kachchh,23.3129,69.7884,57
+Gujarat,Kheda,22.8377,72.9546,56
+Gujarat,MORBI,22.9264,71.0255,1
+Gujarat,Mahesana,23.6085,72.4661,48
+Gujarat,Narmada,21.7352,73.6483,27
+Gujarat,Navsari,20.8134,73.0929,41
+Gujarat,Panch Mahals,22.7204,73.6293,31
+Gujarat,Patan,23.7708,71.7676,21
+Gujarat,Porbandar,21.6531,69.7798,15
+Gujarat,Rajkot,22.02,70.7455,54
+Gujarat,Sabarkantha,23.8073,73.0353,46
+Gujarat,Surat,21.2623,73.0694,99
+Gujarat,Surendra Nagar,22.772,71.592,32
+Gujarat,Tapi,21.1903,73.6341,11
+Gujarat,The Dangs,20.7322,73.699,5
+Gujarat,Vadodara,22.2454,73.2327,93
+Gujarat,Valsad,20.4179,73.1217,36
+Maharashtra,Ahmed Nagar,19.2042,74.6779,88
+Maharashtra,Akola,20.7494,77.054,27
+Maharashtra,Amravati,21.1237,77.6157,42
+Maharashtra,Aurangabad,20.0291,75.2816,45
+Maharashtra,Beed,18.9478,75.8395,29
+Maharashtra,Bhandara,21.1101,79.7675,18
+Maharashtra,Buldhana,20.5117,76.409,31
+Maharashtra,Chandrapur,20.2295,79.4443,39
+Maharashtra,Dhule,21.1102,74.6666,28
+Maharashtra,Gadchiroli,19.7855,80.0682,17
+Maharashtra,Gondia,21.1773,80.2086,11
+Maharashtra,Hingoli,19.6453,77.106,9
+Maharashtra,Jalgaon,20.9386,75.4882,62
+Maharashtra,Jalna,19.8146,75.9833,23
+Maharashtra,Kolhapur,16.4704,74.1612,79
+Maharashtra,Latur,18.3748,76.7617,26
+Maharashtra,Mumbai,18.9808,72.8338,89
+Maharashtra,Nagpur,21.1562,79.088,63
+Maharashtra,Nanded,19.1018,77.5692,42
+Maharashtra,Nandurbar,21.5503,74.2197,19
+Maharashtra,Nashik,20.2597,74.1025,77
+Maharashtra,Osmanabad,18.1896,76.0397,41
+Maharashtra,Parbhani,19.2695,76.6969,17
+Maharashtra,Pune,18.5716,74.07,143
+Maharashtra,Raigarh(MH),18.8914,73.7698,62
+Maharashtra,Ratnagiri,17.2734,73.4573,73
+Maharashtra,Sangli,17.1109,74.7832,66
+Maharashtra,Satara,17.6661,74.1735,80
+Maharashtra,Sindhudurg,16.1323,73.7383,54
+Maharashtra,Solapur,17.792,75.4847,70
+Maharashtra,Thane,19.36,73.3279,90
+Maharashtra,Wardha,20.7664,78.5882,19
+Maharashtra,Washim,20.2271,77.2205,13
+Maharashtra,Yavatmal,20.0845,78.1628,34
+Rajasthan,Ajmer,26.2299,74.7501,58
+Rajasthan,Alwar,27.5915,76.6184,48
+Rajasthan,Banswara,23.4752,74.3639,18
+Rajasthan,Baran,24.9952,76.7566,16
+Rajasthan,Barmer,25.7356,71.4733,27
+Rajasthan,Bharatpur,27.2457,77.2788,33
+Rajasthan,Bhilwara,25.48,74.7291,33
+Rajasthan,Bikaner,28.146,73.3816,27
+Rajasthan,Bundi,25.47,75.7775,18
+Rajasthan,Chittorgarh,24.8287,74.7797,45
+Rajasthan,Churu,28.3455,74.6986,26
+Rajasthan,Dausa,26.8561,76.5139,28
+Rajasthan,Dholpur,26.7435,77.7033,13
+Rajasthan,Dungarpur,23.7325,73.8551,26
+Rajasthan,Ganganagar,29.3955,73.5632,28
+Rajasthan,Hanumangarh,29.2441,74.549,19
+Rajasthan,Jaipur,26.9805,75.7589,85
+Rajasthan,Jaisalmer,27.03,70.9034,13
+Rajasthan,Jalor,25.0978,72.2119,22
+Rajasthan,Jhalawar,24.3747,76.2566,20
+Rajasthan,Jhujhunu,28.0919,75.5524,48
+Rajasthan,Jodhpur,26.7508,72.8233,45
+Rajasthan,Karauli,26.5207,76.9017,25
+Rajasthan,Kota,25.1241,76.1293,29
+Rajasthan,Nagaur,27.064,74.1879,47
+Rajasthan,Pali,25.7079,73.5283,44
+Rajasthan,Rajsamand,25.2163,73.8923,25
+Rajasthan,Sawai Madhopur,26.2169,76.4679,27
+Rajasthan,Sikar,27.6366,75.2875,56
+Rajasthan,Sirohi,24.7589,72.7743,20
+Rajasthan,Tonk,26.1458,75.6719,17
+Rajasthan,Udaipur,24.4077,73.7064,41
+Uttar Pradesh,Agra,27.0374,78.0809,29
+Uttar Pradesh,Aligarh,27.9169,78.0637,37
+Uttar Pradesh,Allahabad,25.3113,81.9614,58
+Uttar Pradesh,Ambedkar Nagar,26.4201,82.6708,52
+Uttar Pradesh,Auraiya,26.6609,79.4832,14
+Uttar Pradesh,Azamgarh,26.0462,83.0798,56
+Uttar Pradesh,Bagpat,29.094,77.3122,15
+Uttar Pradesh,Bahraich,27.6965,81.5123,23
+Uttar Pradesh,Ballia,25.8752,84.1052,39
+Uttar Pradesh,Balrampur,27.4445,82.3745,17
+Uttar Pradesh,Banda,25.4965,80.5619,15
+Uttar Pradesh,Barabanki,26.9377,81.3341,35
+Uttar Pradesh,Bareilly,28.4154,79.4237,29
+Uttar Pradesh,Basti,26.8212,82.6202,32
+Uttar Pradesh,Bijnor,29.3546,78.3985,25
+Uttar Pradesh,Budaun,28.0801,79.0399,21
+Uttar Pradesh,Bulandshahr,28.3492,77.997,33
+Uttar Pradesh,Chandauli,25.2327,83.2608,15
+Uttar Pradesh,Chitrakoot,25.2665,81.0926,9
+Uttar Pradesh,Deoria,26.4227,83.8366,28
+Uttar Pradesh,Etah,27.5097,78.7097,24
+Uttar Pradesh,Etawah,26.769,79.0932,15
+Uttar Pradesh,Faizabad,26.6537,82.0007,38
+Uttar Pradesh,Farrukhabad,27.3779,79.4743,18
+Uttar Pradesh,Fatehpur,25.8736,80.8074,26
+Uttar Pradesh,Firozabad,27.2157,78.5103,16
+Uttar Pradesh,Gautam Buddha Nagar,28.4014,77.535,25
+Uttar Pradesh,Ghaziabad,28.7643,77.4856,33
+Uttar Pradesh,Ghazipur,25.6226,83.5562,42
+Uttar Pradesh,Gonda,27.0689,82.0256,36
+Uttar Pradesh,Gorakhpur,26.6579,83.3614,43
+Uttar Pradesh,Hamirpur,25.7461,79.871,18
+Uttar Pradesh,Hapur,28.6496,77.6956,3
+Uttar Pradesh,Hardoi,27.329,80.1629,24
+Uttar Pradesh,Hathras,27.5775,78.1621,14
+Uttar Pradesh,Jalaun,26.0939,79.3828,22
+Uttar Pradesh,Jaunpur,25.7461,82.5759,41
+Uttar Pradesh,Jhansi,25.5053,78.9634,26
+Uttar Pradesh,Jyotiba Phule Nagar,28.8215,78.3699,15
+Uttar Pradesh,Kannauj,27.0121,79.6888,17
+Uttar Pradesh,Kanpur Dehat,26.4377,79.8586,26
+Uttar Pradesh,Kanpur Nagar,26.3891,80.2289,35
+Uttar Pradesh,Kaushambi,25.4975,81.418,16
+Uttar Pradesh,Kheri,28.1221,80.6672,28
+Uttar Pradesh,Kushinagar,26.8618,83.9348,21
+Uttar Pradesh,Lalitpur,24.7069,78.5017,12
+Uttar Pradesh,Lucknow,26.8416,80.9069,43
+Uttar Pradesh,Maharajganj,27.2028,83.5328,19
+Uttar Pradesh,Mahoba,25.3549,79.7193,11
+Uttar Pradesh,Mainpuri,27.1949,79.0622,14
+Uttar Pradesh,Mathura,27.5816,77.6488,28
+Uttar Pradesh,Mau,26.0405,83.5749,28
+Uttar Pradesh,Meerut,29.0356,77.7777,23
+Uttar Pradesh,Mirzapur,25.0542,82.6094,16
+Uttar Pradesh,Moradabad,28.9142,78.7854,23
+Uttar Pradesh,Muzaffarnagar,29.4146,77.7433,29
+Uttar Pradesh,Pilibhit,28.5348,79.9752,11
+Uttar Pradesh,Pratapgarh,25.8728,81.8316,41
+Uttar Pradesh,Raebareli,26.2031,81.191,48
+Uttar Pradesh,Rampur,28.7944,79.1232,10
+Uttar Pradesh,Saharanpur,29.9487,77.5487,20
+Uttar Pradesh,Sant Kabir Nagar,26.7882,83.0228,17
+Uttar Pradesh,Sant Ravidas Nagar,25.3932,82.4453,13
+Uttar Pradesh,Shahjahanpur,27.8603,79.8058,17
+Uttar Pradesh,Shrawasti,27.7213,81.8999,13
+Uttar Pradesh,Siddharthnagar,27.2734,82.8635,20
+Uttar Pradesh,Sitapur,27.5178,80.8575,25
+Uttar Pradesh,Sonbhadra,24.4083,83.053,20
+Uttar Pradesh,Sultanpur,26.2425,82.2267,43
+Uttar Pradesh,Unnao,26.6094,80.6329,20
+Uttar Pradesh,Varanasi,25.3887,82.9177,55

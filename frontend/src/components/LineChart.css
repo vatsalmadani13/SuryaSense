@@ -1,0 +1,103 @@
+.line-chart {
+  margin: 24px 0 12px;
+}
+.line-chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin-bottom: 6px;
+}
+.line-chart figcaption i,
+.line-chart-tip i {
+  display: inline-block;
+  width: 16px;
+  height: 3px;
+  margin-right: 8px;
+  border-radius: 2px;
+  vertical-align: 4px;
+}
+.line-chart-box {
+  position: relative;
+  touch-action: pan-y;
+}
+.line-chart-box svg {
+  display: block;
+}
+.line-chart-box text {
+  font-size: 13px;
+  fill: var(--soft);
+}
+.line-chart-grid {
+  stroke: var(--line);
+}
+.line-chart-cursor {
+  stroke: var(--soft);
+}
+.line-chart-line {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.line-chart-dot {
+  stroke: #fff;
+  stroke-width: 2;
+}
+.line-chart-box .line-chart-best {
+  font-size: 15px;
+  font-weight: 700;
+  fill: var(--ink);
+  text-anchor: middle;
+}
+.line-chart-labels {
+  display: grid;
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+.line-chart-tip {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  width: max-content;
+  padding: 8px 12px;
+  transform: translate(-50%, -70%);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(58 46 38 / 0.16);
+  font-size: 14px;
+  pointer-events: none;
+}
+.line-chart-tip b,
+.line-chart-tip span {
+  display: block;
+}
+.line-chart-tip strong {
+  margin-left: 6px;
+}
+.line-chart details {
+  margin-top: 14px;
+  font-size: 15px;
+}
+.line-chart summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--soft);
+}
+.line-chart details table {
+  width: auto;
+  min-width: 260px;
+  margin-top: 8px;
+}
+.line-chart details :is(th, td) {
+  padding: 5px 24px 5px 0;
+}
+@media (max-width: 600px) {
+  .line-chart-labels {
+    font-size: 12px;
+  }
+  .line-chart-box text {
+    font-size: 12px;
+  }
+}

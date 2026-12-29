@@ -1,0 +1,93 @@
+.system {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 29px;
+}
+.week-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 17px;
+  flex-wrap: wrap;
+  margin-top: 33px;
+  min-height: 45px;
+}
+.week-top p {
+  font-size: 15px;
+}
+.week {
+  min-height: 385px; /* keeps the page still while the weather loads */
+}
+.week b,
+.week small {
+  display: block;
+  line-height: 1.3;
+}
+.week b {
+  font-weight: 600;
+}
+.week small {
+  font-size: 13px;
+  color: var(--soft);
+}
+.week .line-chart-labels svg {
+  display: block;
+  margin: 4px auto 2px;
+  color: var(--chart-orange);
+}
+
+.forecast-source {
+  min-height: 24px;
+}
+
+.dusty-photo {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.dusty-photo img {
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+.dusty-photo span {
+  position: absolute;
+  inset: 0;
+  background: #b99a78;
+  transition: opacity 0.3s;
+}
+.dusty-photo b {
+  position: absolute;
+  left: 13px;
+  bottom: 13px;
+  padding: 8px 12px;
+  border-radius: 9px;
+  background: #fff;
+  font-size: 15px;
+}
+.cleaned {
+  margin: 14px 0 12px;
+}
+.health-help {
+  margin-bottom: 19px;
+}
+.cleaning-source {
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .system {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .week-top {
+    margin-top: 17px;
+  }
+}
+@media (max-width: 600px) {
+  .week small {
+    font-size: 11px;
+  }
+  .week {
+    min-height: 330px;
+  }
+}
