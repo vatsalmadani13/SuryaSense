@@ -1,6 +1,6 @@
 # SuryaSense frontend
 
-Plain React with Vite. Double-click `Start SuryaSense.bat` one folder up, or run `npm install` and `npm run dev`, then open http://localhost:3050.
+Plain React with Vite. Run `npm install` and `npm run dev`, then open http://localhost:3050.
 
 | Folder | What is inside |
 |---|---|

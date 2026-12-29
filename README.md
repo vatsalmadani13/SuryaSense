@@ -43,7 +43,7 @@ Then, in a second terminal:
 cd backend
 ..\ml\.venv\Scripts\python -m uvicorn main:app --port 8050
 ```
-On Windows, `Start SuryaSense.bat` starts both. Without the model, the website uses a simple formula for the seven-day forecast and says so.
+Without the model, the website uses a simple formula for the seven-day forecast and says so.
 
 To test the backend, run `..\ml\.venv\Scripts\python -m pytest` in the `backend` folder.
 
