@@ -31,6 +31,7 @@ npm install
 npm run dev
 ```
 Then open http://localhost:3050.
+Needs Node.js 22.13 or newer.
 
 ## Run the model
 Needs Python 3.13. The first time, from the main folder:
