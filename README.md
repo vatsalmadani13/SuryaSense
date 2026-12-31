@@ -45,7 +45,11 @@ cd backend
 ```
 Without the model, the website uses a simple formula for the seven-day forecast and says so.
 
-To test the backend, run `..\ml\.venv\Scripts\python -m pytest` in the `backend` folder.
+To test the backend, run these in the `backend` folder:
+```
+..\ml\.venv\Scripts\python -m pip install pytest httpx
+..\ml\.venv\Scripts\python -m pytest
+```
 
 ## Good to know
 - The calculator uses monthly figures that the model worked out in advance for 173 districts. The seven-day forecast asks the model live.

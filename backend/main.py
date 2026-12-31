@@ -1,6 +1,6 @@
 """The backend. The website sends the weather, and the trained model answers with solar units."""
+import datetime
 import sys
-from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -16,7 +16,7 @@ app = FastAPI(title="SuryaSense")
 
 class Day(BaseModel):
     """Weather of one day. FastAPI refuses values outside these limits."""
-    date: date
+    date: datetime.date
     sun: float = Field(ge=0, le=12)  # kWh per square metre on flat ground
     temp: float = Field(ge=-30, le=60)  # average, in Celsius
     temp_max: float = Field(ge=-30, le=60)

@@ -1,0 +1,5 @@
+{
+  "venvPath": "ml",
+  "venv": ".venv",
+  "extraPaths": ["ml"]
+}
